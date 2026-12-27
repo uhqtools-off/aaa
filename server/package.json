@@ -1,0 +1,17 @@
+{
+  "name": "theme-store-server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Self-hosted Theme Store backend: catalogue API, package hosting and online update panel for the native PS4 Theme Store app.",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test test/api.test.js"
+  },
+  "engines": {
+    "node": ">=20.0.0 <25.0.0"
+  },
+  "dependencies": {
+    "busboy": "^1.6.0"
+  }
+}
